@@ -1,6 +1,6 @@
 package org.example;
 
-public class ReverseLetter {
+public class StringUtil {
 
     public static String reversLetter(String str) {
 
