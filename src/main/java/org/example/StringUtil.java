@@ -2,7 +2,7 @@ package org.example;
 
 public class StringUtil {
 
-    public static String reversLetter(String str) {
+    public static String reverseLetter(String str) {
 
         char[] chars = str.toCharArray();
 
