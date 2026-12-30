@@ -12,7 +12,7 @@ public class Main {
 
         String input = scanner.nextLine();
 
-        String result = StringUtil.reversLetter(input);
+        String result = StringUtil.reverseLetter(input);
 
         System.out.println("Результат: " + result);
 
